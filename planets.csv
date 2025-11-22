@@ -1,0 +1,9 @@
+﻿Name,Mass_10^24kg,DistanceFromSun_AU,Moons
+Mercury,0.33,0.39,[]
+Venus,4.87,0.72,[]
+Earth,5.97,1,"[""Moon""]"
+Mars,0.642,1.52,"[""Phobos"", ""Deimos""]"
+Jupiter,1898,5.2,"[""Ganymede"", ""Callisto"", ""Io""]"
+Saturn,568,9.58,"[""Titan"", ""Rhea"", ""Iapetus""]"
+Uranus,86.8,19.2,"[""Titania"", ""Oberon"", ""Umbriel""]"
+Neptune,102,30.1,"[""Triton"", ""Proteus"", ""Nereid""]"
