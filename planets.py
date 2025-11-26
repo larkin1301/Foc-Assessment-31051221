@@ -6,7 +6,6 @@ class Planets:
         Loads the data from csv once and stores it locally.
         """
         self._data = pd.read_csv("planets.csv")
-        return None
     
     def get_data(self, planet: str | None = None) -> pd.DataFrame:
         """
@@ -19,9 +18,9 @@ class Planets:
                                 is not found.
         """
         if planet is None:
-            return self._data.copy()
-        else:
-            return self._data[self._data["planet"] == planet].copy()
+            return self._data
+        
+        return self._data[self._data["planet"] == planet].copy()
         
     def relative_to_earth(self, planet: str | None = None) -> pd.DataFrame:
         """
@@ -32,4 +31,7 @@ class Planets:
         :return: DataFrame - DataFrame containing requested data, or blank if the planet 
                                 is not found.  
         """
-        rel = self._data.copy()
+        if planet is None:
+            pass
+        pass
+        # Logic for finding and changing specific planet
