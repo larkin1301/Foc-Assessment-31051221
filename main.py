@@ -17,10 +17,10 @@ def main():
     df = planets.get_data()
 
     if len(sys.argv) > 1:
-        if sys.argv[1] == "cli":
-            ui = CLI(planets)
+        if sys.argv[1].lower() == "gui":
+            ui = GUI(planets)
     else:
-        ui = GUI(planets)
+        ui = CLI(planets)
     
     ui.mainloop()
 
