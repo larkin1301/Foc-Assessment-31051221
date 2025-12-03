@@ -1,5 +1,6 @@
 import pandas as pd
 import sys
+import query_layer
 from planets import Planets
 
 class CLI:
@@ -20,10 +21,8 @@ class CLI:
         string_input = user_input.split(" ")
     
     def _question(self, user_input: str) -> None:
-        # derive topic
 
-        # derive subject
-        print("_question: ", user_input)
+        print("_question:", user_input.lstrip())
         pass
     
     def _control_flow(self, user_input: str) -> None:
