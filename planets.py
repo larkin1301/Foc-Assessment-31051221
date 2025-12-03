@@ -7,6 +7,9 @@ class Planets:
         """
         self._data = pd.read_csv("planets.csv")
     
+    def __str__(self) -> str:
+        return str(self._data) # test this
+    
     def get_data(self, planet: str | None = None) -> pd.DataFrame:
         """
         Gets all data for a specified planet, if no planet is specified, returns all planets.
