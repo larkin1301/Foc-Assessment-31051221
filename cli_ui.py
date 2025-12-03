@@ -1,6 +1,6 @@
 import pandas as pd
 import sys
-from planets import Planets # Import the class, not the module
+from planets import Planets
 
 class CLI:
     def __init__(self, planets: Planets):
@@ -23,7 +23,7 @@ class CLI:
         # derive topic
 
         # derive subject
-        print("_question")
+        print("_question: ", user_input)
         pass
     
     def _control_flow(self, user_input: str) -> None:
