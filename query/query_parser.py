@@ -3,14 +3,14 @@ def normalise(text):
         return ""
     
     text = text.lower()
-    for ch in ".,!?<>-_=/\|(){}[]":
+    for ch in ".,!?<>-_=/\\|(){}[]":
         text = text.replace(ch, "")
     return text
 
 PLANET_NAMES = {"mercury", "venus", "earth", "mars", "jupiter", "saturn", "uranus", "neptune"}
 KEYWORDS = {
     "moons" : ["moon", "moons"],
-    "mass" : ["mass", "heavy"],
+    "mass" : ["mass", "heavy", "massive"],
     "distance" : ["distance", "far", "from the sun"] 
 }
 

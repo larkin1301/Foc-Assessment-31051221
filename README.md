@@ -1,4 +1,11 @@
+# AI Declaration
+
+AITS 2 - AI for shaping.
+
+
 Hi,
+
+
 
 When you launch the program and supply the term 'gui', you'll get the tkinter gui, if you launch with no cmd line args then cli is default.
 'python main.py gui' -> gui
