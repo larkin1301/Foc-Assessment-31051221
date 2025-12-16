@@ -1,0 +1,38 @@
+-------- Techniques
+inheritance - planets, moon extends planets
+abstraction - ensure classes are as simple as possible
+encapsulation - only expose data and functions outside the class where necessary, use methods
+                to access attributes
+decomposition - break down larger classes into numerous smaller classes where possible
+generalisation - ensure classes are kept generic where possible, and specialisation occurs in
+                    derived classes where possible
+composition - the process of building large things by combining smaller, less complex things
+
+-------- Classes
+entity class - main type of class in a program. these represent things from the problem domain.
+                payroll system example; people, departments, roles
+control class - classes built to control or manage other objects
+value class - special type of entity object that simply hold a value, usually immutable
+boundary class - manage input and output from users or other applications, an exaple of this
+                    would be a user interface or api
+
+-------- 
+cohesion - this is a measure of complexity of the responsibilities of a class. a class should
+            have as few responsibilities as possible, while containing all features required.
+            too much cohesion means a program becomes incredibly complex, too little would be
+            incohesive and not in line with OOP ethos
+coupling - this is a measure of connections between classes, the fewer, the better. OOP wants
+            a flexible architecture, so modules that can be decoupled are good
+seperation of concerns - system components and their responsibilities should not overlap
+polymorphism - this is the concept of creating a superclass that can become one of its
+                subclasses later on.
+interfaces - a classes methods and attributes are referred to as its 'interfaces', typed
+            languages will allow you to define an interface without implementing it
+
+--------
+
+moons being derived of planets violates the liskov principle:
+    planets orbit stars, moons orbit planets,
+    planets can have moons, moons cant have moons
+
+adopt celestialbody class instead

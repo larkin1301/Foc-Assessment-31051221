@@ -1,22 +1,24 @@
 import sys
-import pandas as pd
-from planets import Planets
-from cli_ui import CLI
-from gui_ui import GUI
+
+from infrastructure.csv_loader import load_space_from_csv
+from query.query_layer import QueryLayer
+from ui.cli_ui import CLI
+from ui.gui_ui import GUI
 
 def main():
-    planets = Planets()
-    df = planets.get_data()
 
-    if len(sys.argv) > 1:
-        if sys.argv[1].lower() == "gui":
-            ui = GUI(planets)
+    space = load_space_from_csv("sampledata/planets.csv")
+    query = QueryLayer(space)
+
+    # UI selection
+
+    if len(sys.argv) > 1 and sys.argv[1].lower() == "gui":
+            ui = GUI(query)
     else:
-        ui = CLI(planets)
+        ui = CLI(query)
     
     ui.mainloop()
 
-    #show_data(df)
 
 if __name__ == "__main__":
     main()

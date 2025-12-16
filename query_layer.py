@@ -1,1 +1,0 @@
-# Uses query_parser and has code for searching dataframe by entity, attribute
