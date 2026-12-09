@@ -1,7 +1,3 @@
-# AI Declaration
-
-AITS 2 - AI for shaping.
-
 ## How-to's
 Hi,
 
