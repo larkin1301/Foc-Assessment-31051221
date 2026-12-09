@@ -15,9 +15,6 @@ The software also features a super basic semantic conversational query method, i
  - Python
  - TKInter for GUI
 
-## Screenshots / Demo
-Screenshots, GIFs or a link to a live demonstration.
-
 ## Getting Started
 When you launch the program and supply the term 'gui', you'll get the tkinter gui, if you launch with no cmd line args then cli is default.<br>
 'python main.py gui' -> gui<br>
