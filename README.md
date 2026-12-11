@@ -37,11 +37,11 @@ solar-system-explorer/
 ## Screenshots
 
 ### GUI
-![GUI](images\default.png)
+![GUI](images/default.png)
 
-![Valid Question](images\valid_question_2.png)
+![Valid Question](images/valid_question_2.png)
 
-![Another Question](images\valid_question.png)
+![Another Question](images/valid_question.png)
 
 ## Getting started
 
